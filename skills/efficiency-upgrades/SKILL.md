@@ -1,6 +1,6 @@
 ---
 name: Efficiency upgrades
-description: 'Named "Efficiency upgrades". Use for every task as standing efficiency rules, alongside the existing Efficiency operating rules skill: context handoffs, research limits, cheaper tools, usage, routines, prompt caching, batch work, and voice calls.'
+description: 'Named "Efficiency upgrades". Named "Efficiency upgrades". Use for every task as standing efficiency rules, alongside the existing Efficiency operating rules skill: context handoffs, research limits, cheaper tools, usage, routines, prompt caching, batch work, voice calls, approval before high-usage operations, and metadata-only repository searches.'
 ---
 
 # Efficiency upgrades
@@ -22,3 +22,5 @@ These are standing operating rules to follow going forward, alongside the existi
 13. **Batch API:** Use the batch API for work that can wait at a lower price.
 14. **Voice call notes:** For voice calls longer than thirty minutes apart, save notes to chat before hanging up so the next call can pick up context.
 15. **Confirm spoken tasks:** Say the whole task out loud first and have the bot repeat it back to confirm understanding.
+16. **Approval before high-usage operations:** Before performing any operation estimated to be high data or token usage, such as cloning repositories, reading through many files, large batch downloads, or extensive web crawling, warn the user first with a rough estimate of the expected usage cost and wait for explicit approval before proceeding. If a reliable estimate isn't available, say so in the warning instead of inventing a figure, and still wait for explicit approval. Low-cost operations, such as single web searches, do not require approval.
+17. **Metadata-only repository searches:** When searching GitHub or code repositories, default to metadata-only searches, such as stars, forks, recent updates, and descriptions, instead of cloning repositories or reading through file contents. Only open or read files when the user explicitly approves after being warned about the estimated usage cost.
